@@ -1,0 +1,180 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}" />
+<div class="container my-4 px-0">
+  <!-- Persyaratan Umum -->
+  <p class="fw-bold mb-2">Persyaratan Aplikasi Kartu Kredit Bank Mega</p>
+  <div class="container my-3 px-0">
+    <!-- Persyaratan Umum -->
+    <div class="table-responsive mb-4 rounded-4">
+      <table class="table table-bordered text-center align-middle">
+        <thead class="table-header table-warning">
+          <tr>
+            <th class="px-3 py-3 text-nowrap">Persyaratan Umum</th>
+            <th class="px-3 py-3 text-nowrap">Mega Travel Card</th>
+            <th class="px-3 py-3 text-nowrap">Mega Platinum Card</th>
+            <th class="px-3 py-3 text-nowrap">Mega Gold Card</th>
+            <th class="px-3 py-3 text-nowrap">Mega Metro Card</th>
+            <th class="px-3 py-3 text-nowrap">Transmart Mega Card</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Umur Pemegang Kartu Utama
+            </td>
+            <td colspan="5">21 – 65 Tahun</td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Umur Pemegang Kartu Tambahan
+            </td>
+            <td colspan="5">Minimal 17 Tahun</td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Minimum Penghasilan
+            </td>
+            <td>Rp 10 Juta</td>
+            <td>Rp 5 Juta</td>
+            <td>Rp 3 Juta</td>
+            <td>Rp 3 Juta</td>
+            <td>Rp 3 Juta</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Persyaratan Dokumen -->
+    <h6 class="fw-bold mb-3">Persyaratan Dokumen</h6>
+    <div class="table-responsive rounded-4">
+      <table class="table table-bordered align-middle">
+        <thead class="table-header">
+          <tr>
+            <th class="px-3 py-3 text-nowrap">Dokumen</th>
+            <th class="px-3 py-3 text-nowrap">Karyawan</th>
+            <th class="px-3 py-3 text-nowrap">Wiraswasta</th>
+            <th class="px-3 py-3 text-nowrap">Profesional</th>
+            <th class="px-3 py-3 text-nowrap">Ibu Rumah Tangga</th>
+            <th class="px-3 py-2 text-nowrap">
+              Pemilik Kartu Kredit<br />Bank Mega
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td
+              class="px-3 py-3 text-align-start text-nowrap"
+              style="text-align: left"
+            >
+              Fotokopi KTP/Paspor dan KITAS yang Berlaku
+            </td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Fotokopi KTP/Paspor dan KITAS Calon<br />
+              Pemegang Kartu Tambahan yang Berlaku
+            </td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">✔*</span></td>
+            <td><span class="checkmark">-</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Slip Gaji Bulan Terakhir
+            </td>
+            <td><span class="checkmark">✔**</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">✔***</span></td>
+            <td><span class="checkmark">-</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Surat Keterangan Kerja(Asli)
+            </td>
+            <td><span class="checkmark">✔**</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Fotokopi Rekening Tabungan/Koran 3 Bulan Terakhir
+            </td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">-</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Fotokopi Kartu Utama Kredit Bank Mega
+            </td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">-</span></td>
+            <td><span class="checkmark">✔</span></td>
+            <td><span class="checkmark">-</span></td>
+          </tr>
+          <tr>
+            <td class="px-3 py-3 text-nowrap" style="text-align: left">
+              Fotokopi NPWP
+            </td>
+            <td><span class="checkmark">✔****</span></td>
+            <td><span class="checkmark">✔****</span></td>
+            <td><span class="checkmark">✔****</span></td>
+            <td><span class="checkmark">✔****</span></td>
+            <td><span class="checkmark">✔****</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Detail Persyaratan Dokumen -->
+    <div class="display-flex w-100 row mt-2 mb-2 ml-3 ml-md-1">
+      <div class="col-2 col-md-1 p-0">
+        <p class="d-flex justify-content-center fw-bold" style="color: #fa9d1c">
+          *
+        </p>
+      </div>
+      <div class="col-10 col-md-11 p-0">
+        Untuk Pengajuan kartu tambahan / suplemen
+      </div>
+    </div>
+    <div class="display-flex w-100 row ml-3 ml-md-1">
+      <div class="col-2 col-md-1 p-0">
+        <p class="d-flex justify-content-center fw-bold" style="color: #fa9d1c">
+          **
+        </p>
+      </div>
+      <div class="col-10 col-md-11 p-0">Pilih salah satu</div>
+    </div>
+    <div class="display-flex w-100 row ml-3 ml-md-1">
+      <div class="col-2 col-md-1 p-0">
+        <p class="d-flex justify-content-center fw-bold" style="color: #fa9d1c">
+          ***
+        </p>
+      </div>
+      <div class="col-10 col-md-11 p-0">
+        Slip gaji suami beserta FC Kartu Keluarga (apabila dilampirkan)
+      </div>
+    </div>
+    <div class="display-flex w-100 row ml-3 ml-md-1">
+      <div class="col-2 col-md-1 p-0">
+        <p class="d-flex justify-content-center fw-bold" style="color: #fa9d1c">
+          ****
+        </p>
+      </div>
+      <div class="col-10 col-md-11 p-0">
+        Untuk pengajuan kredit limit di atas Rp 50 Juta
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,108 @@
+<footer class="bg-white border-top p-4 shadow-sm mt-auto w-100">
+  <div class="container">
+    <!-- Disclaimer -->
+    <div
+      class="alert alert-warning text-center small rounded-2 py-2 mb-4"
+      style="font-size: 11px"
+    >
+      Baca Syarat & Ketentuan Pengajuan dan Pemegang
+      <br />
+      Kartu Kredit Bank Mega
+      <button
+        class="btn btn-link p-0 m-0 text-warning fw-bold text-decoration-none"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#syaratKetentuan"
+        aria-controls="syaratKetentuan"
+      >
+        di sini
+      </button>
+    </div>
+
+    <!-- Offcanvas (pisah file biar rapih) -->
+    {% include "offcanvas.html" %}
+
+    <!-- Footer Content -->
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <a href="#" class="d-inline-block mb-3" aria-label="Bank Mega">
+          <img
+            class="img-fluid"
+            style="max-height: 60px"
+            src="https://cdn.bankmega.com/prod.mega.cms.media/filer_public/2d/91/2d91c135-ba75-4c99-8da0-1a45e1e32f05/bank_mega_logo.png"
+            alt="Logo Bank Mega"
+            loading="lazy"
+          />
+        </a>
+        <h6 class="fw-bold">Kantor Pusat</h6>
+        <p class="text-muted mb-1">Menara Bank Mega</p>
+        <p class="text-muted small">
+          Jl. Kapten P. Tendean No.12–14A Jakarta 12790
+        </p>
+      </div>
+
+      <div class="col-md-4 mb-3">
+        <h6 class="fw-bold">Hubungi Kami</h6>
+        <p class="mb-1"><span class="text-warning fw-bold">MEGACALL</span></p>
+        <a href="tel:08041500010" class="d-block text-muted">08041500010</a>
+        <a href="tel:+622129601600" class="d-block text-muted mt-2"
+          >+62 21 29601600 (Luar Negeri)</a
+        >
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Sosial Media</h6>
+        <div class="d-flex gap-3 fs-4">
+          <a href="#" aria-label="Facebook"
+            ><i class="fab fa-facebook text-warning"></i
+          ></a>
+          <a href="#" aria-label="Twitter"
+            ><i class="fab fa-twitter text-warning"></i
+          ></a>
+          <a href="#" aria-label="Instagram"
+            ><i class="fab fa-instagram text-warning"></i
+          ></a>
+          <a href="#" aria-label="YouTube"
+            ><i class="fab fa-youtube text-warning"></i
+          ></a>
+          <a href="#" aria-label="TikTok"
+            ><i class="fab fa-tiktok text-warning"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Info Bank -->
+    <p class="fw-bold mt-3 mb-0" style="line-height: 1.6">
+      Bank Mega berizin dan diawasi Otoritas Jasa Keuangan & Bank Indonesia
+      serta merupakan peserta penjaminan LPS. <br />
+      <span class="text-muted small">
+        * Maksimum nilai simpanan yang dijamin LPS per nasabah per bank adalah
+        Rp 2 miliar </span
+      ><br />
+      <span class="text-muted small">
+        * Untuk mengetahui Tingkat Bunga Penjaminan LPS silahkan akses
+        <a class="text-warning" href="#">di sini</a>
+      </span>
+    </p>
+
+    <div class="d-flex align-items-start gap-3 mb-4 mt-2">
+      <img
+        src="https://cdn.bankmega.com/prod.mega.cms.media/filer_public/81/d4/81d4c012-120f-4736-be6e-7ead9d447205/sbdk.png"
+        alt="Suku Bunga Dasar Kredit"
+        class="img-fluid"
+        style="max-height: 24px"
+      />
+      <img
+        src="https://cdn.bankmega.com/prod.mega.cms.media/filer_public/98/3b/983b019a-6876-40c4-a54c-f4698fd13154/logo_laps_sjk.png"
+        alt="LPS"
+        class="img-fluid"
+        style="max-height: 24px"
+      />
+    </div>
+
+    <p class="text-center small text-muted mb-0">
+      © 2025 PT Bank Mega, Tbk. |
+      <a class="text-warning" href="#">Privacy Link</a>
+    </p>
+  </div>
+</footer>

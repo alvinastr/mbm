@@ -1,0 +1,90 @@
+{% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}" />
+<div
+  class="offcanvas offcanvas-bottom overflow-auto rounded-top-4"
+  tabindex="-1"
+  id="syaratKetentuan"
+  aria-labelledby="syaratKetentuanLabel"
+  x-data="{ activeTab: 0, fullHeight: false }"
+  @hidden.bs.offcanvas="activeTab = 0; fullHeight = false"
+  x-init="
+    $nextTick(() => {
+      let body = $el.querySelector('.offcanvas-body');
+      body.addEventListener('scroll', () => {
+        fullHeight = body.scrollTop > 50;
+      });
+      
+      // Add listener to properly reset tab when offcanvas is hidden
+      const offcanvasElement = $el;
+      offcanvasElement.addEventListener('hidden.bs.offcanvas', function () {
+        Alpine.evaluate($el, 'activeTab = 0');
+    });
+  "
+  :style="'height: 80vh'"
+  style="transition: height 0.4s ease-in-out"
+>
+  <!-- Header -->
+  <div
+    class="d-flex offcanvas-header justify-content-between align-items-center mb-0"
+  >
+    <button
+      type="button"
+      class="btn-close text-reset"
+      data-bs-dismiss="offcanvas"
+      aria-label="Close"
+    ></button>
+    <h5
+      class="offcanvas-title font-heading text-start p-2 flex-grow-1 fw-bold"
+      id="syaratKetentuanLabel"
+    >
+      Syarat & Ketentuan
+    </h5>
+  </div>
+
+  <!-- Body -->
+  <div class="offcanvas-body small overflow-auto">
+    <!-- Tabs -->
+    <div>
+      <ul
+        class="nav nav-pills nav-tab-custom d-flex mb-3"
+        role="tablist"
+        x-ref="tabs"
+      >
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            :class="{ 'active': activeTab === 0 }"
+            @click="activeTab = 0"
+            type="button"
+            role="tab"
+          >
+            <span class="text-center">Syarat Pengajuan<br />Kartu Kredit</span>
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button
+            class="nav-link"
+            :class="{ 'active': activeTab === 1 }"
+            @click="activeTab = 1"
+            type="button"
+            role="tab"
+          >
+            <span class="text-center">Syarat Pemegang<br />Kartu Kredit</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Tab Content -->
+    <div class="mt-3">
+      <div x-show="activeTab === 0" x-transition.opacity.duration.300ms>
+        {% include "table_pengajuan.html" %}
+      </div>
+
+      <div x-show="activeTab === 1" x-transition.opacity.duration.300ms>
+        <p class="fw-bold mb-2">Hak & Kewajiban Pemegang Kartu</p>
+        {% include "syarat_pemegangcc.html" %}
+      </div>
+    </div>
+  </div>
+</div>
