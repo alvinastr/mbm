@@ -9,16 +9,16 @@
   @hidden.bs.offcanvas="activeTab = 0; fullHeight = false"
   x-init="
     $nextTick(() => {
-      let body = $el.querySelector('.offcanvas-body');
+      const body = $el.querySelector('.offcanvas-body');
       body.addEventListener('scroll', () => {
         fullHeight = body.scrollTop > 50;
       });
       
       // Add listener to properly reset tab when offcanvas is hidden
-      const offcanvasElement = $el;
-      offcanvasElement.addEventListener('hidden.bs.offcanvas', function () {
+      $el.addEventListener('hidden.bs.offcanvas', () => {
         Alpine.evaluate($el, 'activeTab = 0');
-    });
+      });
+    })
   "
   :style="'height: 80vh'"
   style="transition: height 0.4s ease-in-out"
