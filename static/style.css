@@ -80,17 +80,17 @@ h6,
 }
 
 .table thead.table-header th {
-  background-color: #fa9d1c !important;
-  color: #fff !important;
+  background-color: #fa9d1c;
+  color: #fff;
 }
 
 .table tbody tr td {
-  border: 1px solid #feebd2 !important;
+  border: 1px solid #feebd2;
 }
 
 /* Checkmark */
 .checkmark {
-  color: #fa9d1c !important;
+  color: #fa9d1c;
 }
 
 /* Tabs */
@@ -119,7 +119,7 @@ h6,
   font-weight: 400;
   color: #666;
   border-radius: 0;
-  background: none !important;
+  background: none;
   transition: color 0.3s ease;
   text-align: center;
   justify-content: center;
@@ -132,7 +132,7 @@ h6,
 .nav-pills .nav-link.active {
   color: #fa9d1c;
   font-weight: 600;
-  background-color: transparent !important;
+  background-color: transparent;
   border: none;
   border-bottom: 3px solid #fa9d1c;
 }

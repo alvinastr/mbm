@@ -1,20 +1,13 @@
 <style>
-  /* Saat terbuka */
-  .accordion-button:not(.collapsed) {
-    color: rgb(250, 157, 28); /* teks jadi oranye */
-  }
-
-  /* Ubah juga warna arrow (ikon bawaan accordion) */
   .accordion-button:not(.collapsed)::after {
     color: rgb(250, 157, 28);
     filter: invert(47%) sepia(83%) saturate(532%) hue-rotate(360deg) brightness(100%) contrast(96%);
   }
 
-  /* Saat accordion terbuka */
   .accordion-button:not(.collapsed) {
-    color: rgb(250, 157, 28) !important; /* teks jadi oranye */
-    background-color: #fff; /* biar background tetap putih */
-    box-shadow: none; /* opsional, hilangin shadow */
+    color: rgb(250, 157, 28) !important;
+    background-color: #fff;
+    box-shadow: none;
   }
 </style>
 

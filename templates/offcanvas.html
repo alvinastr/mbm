@@ -30,12 +30,6 @@
     <button type="button" class="btn faq-mobile-btn-close" style="background: #D8DCE8;" data-bs-dismiss="offcanvas" aria-label="Close">
       <i style="color: white;" class="fas fa-times"></i>
     </button>
-    {% comment %} <button
-      type="button"
-      class="btn-close text-reset"
-      data-bs-dismiss="offcanvas"
-      aria-label="Close"
-    ></button> {% endcomment %}
     <h5
       class="offcanvas-title font-heading text-start p-2 flex-grow-1 fw-bold"
       id="syaratKetentuanLabel"
@@ -90,7 +84,6 @@
 
       <div x-show="activeTab === 1" x-transition.opacity.duration.300ms>
         <div class="container my-4 px-0">
-          {% comment %} <p class="fw-bold mb-2">Hak & Kewajiban Pemegang Kartu</p> {% endcomment %}
           {% include "syarat_pemegangcc.html" %}
         </div>
       </div>
