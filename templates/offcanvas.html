@@ -27,12 +27,15 @@
   <div
     class="d-flex offcanvas-header justify-content-between align-items-center mb-0"
   >
-    <button
+    <button type="button" class="btn faq-mobile-btn-close" style="background: #D8DCE8;" data-bs-dismiss="offcanvas" aria-label="Close">
+      <i style="color: white;" class="fas fa-times"></i>
+    </button>
+    {% comment %} <button
       type="button"
       class="btn-close text-reset"
       data-bs-dismiss="offcanvas"
       aria-label="Close"
-    ></button>
+    ></button> {% endcomment %}
     <h5
       class="offcanvas-title font-heading text-start p-2 flex-grow-1 fw-bold"
       id="syaratKetentuanLabel"
@@ -58,7 +61,9 @@
             type="button"
             role="tab"
           >
-            <span class="text-center">Syarat Pengajuan<br />Kartu Kredit</span>
+            <span class="text-center" style="font-family: 'DM Sans', sans-serif;
+              font-weight: 500;
+              font-size: 1.2rem;">Syarat Pengajuan<br />Kartu Kredit</span>
           </button>
         </li>
         <li class="nav-item" role="presentation">
@@ -69,7 +74,9 @@
             type="button"
             role="tab"
           >
-            <span class="text-center">Syarat Pemegang<br />Kartu Kredit</span>
+            <span class="text-center" style="font-family: 'DM Sans', sans-serif;
+              font-weight: 500;
+              font-size: 1.2rem;">Syarat Pemegang<br />Kartu Kredit</span>
           </button>
         </li>
       </ul>
@@ -82,8 +89,10 @@
       </div>
 
       <div x-show="activeTab === 1" x-transition.opacity.duration.300ms>
-        <p class="fw-bold mb-2">Hak & Kewajiban Pemegang Kartu</p>
-        {% include "syarat_pemegangcc.html" %}
+        <div class="container my-4 px-0">
+          {% comment %} <p class="fw-bold mb-2">Hak & Kewajiban Pemegang Kartu</p> {% endcomment %}
+          {% include "syarat_pemegangcc.html" %}
+        </div>
       </div>
     </div>
   </div>

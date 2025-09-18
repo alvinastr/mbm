@@ -1,0 +1,287 @@
+{% load static %} {% include "offcanvas.html" %}
+
+<style>
+  .accordion-button {
+    position: relative;
+    padding-right: 3rem;
+  }
+
+  .accordion-button::after {
+    position: absolute;
+    right: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-left: 0;
+  }
+
+  .faq-bg-wrapper {
+    background-size: cover;
+    background-image: url(/static/faq_mobile.svg), linear-gradient(180deg, rgba(249, 250, 255, 0.10) 0%, #F9FAFF 50.52%, #FFF 100%);
+  }
+</style>
+
+<div class="faq-bg-wrapper">
+  
+  <div class="container">
+    <div id="faq-section" class="faq-margin-wrapper">
+      <div class="text-center mx-lg-3 pt-lg-5">
+        <h2 class="faq-title-text" style="    font-size: 1.7rem;
+          margin-top: 3rem;
+          font-weight: 600;">
+          <span class="faq-title-text-color" style="color: #fa9d1c">Pertanyaan</span> yang Sering
+          Ditanyakan
+        </h2>
+        <p class="faq-sub-title-text" style="color: #71747d;
+          font-family: 'DM Sans', sans-serif;
+          font-size: 1rem;
+          font-weight: 400;
+          line-height: 40px;">Temukan jawabannya di sini</p>
+      </div>
+
+      <div class="accordion my-lg-5 py-lg-2 mx-auto" id="faq-accordion1">
+        <div class="accordion-item my-3"  style="margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        border: none;
+        box-shadow: 0px 2px 8px 0px rgba(48, 49, 53, 0.16);">
+          <h2 class="accordion-header" id="heading1">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse1"
+              aria-expanded="false"
+              aria-controls="collapse1"
+              style="font-size: 1rem;
+                color: #707070;
+                font-family: 'DM Sans', sans-serif;
+                font-weight: 400;"
+            >
+              Apa itu aplikasi M-Smile?
+            </button>
+          </h2>
+
+          <div
+            id="collapse1"
+            class="accordion-collapse collapse fade"
+            aria-labelledby="heading1"
+            data-bs-parent="#faq-accordion1"
+          >
+          <div class="faq-divider" style="
+              background: #d3d3d3;
+              width: 95%;
+              height: 1px;
+              margin-left: auto;
+              margin-right: auto;"></div>
+            <div class="accordion-body">
+              <div class="d-inline-flex gap-2">
+                <div class="ml-md-2">
+                  <img
+                    class="faq-arrow-right"
+                    src="/static/arrow-right.svg"
+                    alt="Arrow Right"
+                  />
+                </div>
+                <p class="faq-card-text" style="color: #707070;
+                    font-family: 'DM Sans', sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;">test</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% comment %} 2 {% endcomment %}
+      <div class="accordion my-lg-5 py-lg-2 mx-auto" id="faq-accordion2">
+        <div class="accordion-item my-3"  style="margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        border: none;
+        box-shadow: 0px 2px 8px 0px rgba(48, 49, 53, 0.16);">
+          <h2 class="accordion-header" id="heading2">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse2"
+              aria-expanded="false"
+              aria-controls="collapse2"
+              style="font-size: 1rem;
+                color: #707070;
+                font-family: 'DM Sans', sans-serif;
+                font-weight: 400;"
+            >
+              Apa saja keungtungannya menggunakan M-Smile?
+            </button>
+          </h2>
+
+          <div
+            id="collapse2"
+            class="accordion-collapse collapse fade"
+            aria-labelledby="heading2"
+            data-bs-parent="#faq-accordion2"
+          >
+          <div class="faq-divider" style="
+              background: #d3d3d3;
+              width: 95%;
+              height: 1px;
+              margin-left: auto;
+              margin-right: auto;"></div>
+            <div class="accordion-body">
+              <div class="d-inline-flex gap-2">
+                <div class="ml-md-2">
+                  <img
+                    class="faq-arrow-right"
+                    src="/static/arrow-right.svg"
+                    alt="Arrow Right"
+                  />
+                </div>
+                <p class="faq-card-text" style="color: #707070;
+                    font-family: 'DM Sans', sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;">test</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% comment %} 3 {% endcomment %}
+      <div class="accordion my-lg-5 py-lg-2 mx-auto" id="faq-accordion3">
+        <div class="accordion-item my-3"  style="margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        border: none;
+        box-shadow: 0px 2px 8px 0px rgba(48, 49, 53, 0.16);">
+          <h2 class="accordion-header" id="heading3">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse3"
+              aria-expanded="false"
+              aria-controls="collapse3"
+              style="font-size: 1rem;
+                color: #707070;
+                font-family: 'DM Sans', sans-serif;
+                font-weight: 400;"
+            >
+              Dokumen apa saja yang harus disiapkan untuk registrasi aplikasi aplikasi M-Smile
+            </button>
+          </h2>
+
+          <div
+            id="collapse3"
+            class="accordion-collapse collapse fade"
+            aria-labelledby="heading3"
+            data-bs-parent="#faq-accordion3"
+          >
+          <div class="faq-divider" style="
+              background: #d3d3d3;
+              width: 95%;
+              height: 1px;
+              margin-left: auto;
+              margin-right: auto;"></div>
+            <div class="accordion-body">
+              <div class="d-inline-flex gap-2">
+                <div class="ml-md-2">
+                  <img
+                    class="faq-arrow-right"
+                    src="/static/arrow-right.svg"
+                    alt="Arrow Right"
+                  />
+                </div>
+                <p class="faq-card-text" style="color: #707070;
+                    font-family: 'DM Sans', sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;">test</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% comment %} 4 {% endcomment %}
+      <div class="accordion my-lg-5 py-lg-2 mx-auto" id="faq-accordion4">
+        <div class="accordion-item my-3"  style="margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        border: none;
+        box-shadow: 0px 2px 8px 0px rgba(48, 49, 53, 0.16);">
+          <h2 class="accordion-header" id="heading4">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapse4"
+              aria-expanded="false"
+              aria-controls="collapse4"
+              style="font-size: 1rem;
+                color: #707070;
+                font-family: 'DM Sans', sans-serif;
+                font-weight: 400;"
+            >
+              Bagimana caranya registrasi M-Smile jika Saya sudah memiliki tabungan/kartu kredit Bank Mega?
+            </button>
+          </h2>
+
+          <div
+            id="collapse4"
+            class="accordion-collapse collapse fade"
+            aria-labelledby="heading4"
+            data-bs-parent="#faq-accordion4"
+          >
+          <div class="faq-divider" style="
+              background: #d3d3d3;
+              width: 95%;
+              height: 1px;
+              margin-left: auto;
+              margin-right: auto;"></div>
+            <div class="accordion-body">
+              <div class="d-inline-flex gap-2">
+                <div class="ml-md-2">
+                  <img
+                    class="faq-arrow-right"
+                    src="/static/arrow-right.svg"
+                    alt="Arrow Right"
+                  />
+                </div>
+                <p class="faq-card-text" style="color: #707070;
+                    font-family: 'DM Sans', sans-serif;
+                    font-size: 16px;
+                    font-weight: 400;">test</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Disclaimer -->
+    <div
+      class="alert alert-warning text-center small rounded-4 py-2 mb-4"
+      style="
+        color: #2d2d2d;
+        background-color: #fbebd5;
+        border-color: #fbebd5;
+        font-family: 'DM Sans', sans-serif;
+        font-size: 1rem;
+        font-weight: 400;
+        border-radius: 24px;
+        padding: 28px;
+        position: relative;
+        top: 2rem;
+      "
+    >
+      Baca Syarat & Ketentuan Pengajuan dan Pemegang
+      <br />
+      Kartu Kredit Bank Mega
+      <button
+        class="btn btn-link p-0 m-0 text-warning fw-bold text-decoration-none"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#syaratKetentuan"
+        aria-controls="syaratKetentuan"
+      >
+        di sini
+      </button>
+    </div>
+  </div>
+</div>

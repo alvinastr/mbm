@@ -13,6 +13,55 @@ h6,
   font-family: "DM Sans", sans-serif;
 }
 
+/* .footer-title-text {
+  font-family:'DM Sans', sans-serif; 
+  font-weight:500;
+  line-height:1vh;
+  color: #0A142F;
+}
+
+.footer-title2-text {
+  color: #636772;
+  font-family: "DM Sans", sans-serif;
+}
+
+.footer-subtitle-text {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 700;
+  line-height: 27px;
+  color: #636772;
+}
+
+.footer-phone-text {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+} */
+
+#footer-section {
+  background-size: contain;
+  background-image: url(/static/mobile_footer.svg);
+}
+
+.footer-title-text {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  line-height: 4vh;
+  font-size: 1.2rem;
+  color: #0a142f;
+}
+
+.footer-ul-asterisk {
+  list-style-type: none;
+  padding-left: 1em;
+}
+
+.footer-ul-asterisk li::marker {
+  content: "* ";
+  color: inherit;
+}
+
 /* Table */
 .table-header {
   background-color: #fa9d1c;

@@ -1,343 +1,657 @@
+<style>
+  /* Saat terbuka */
+  .accordion-button:not(.collapsed) {
+    color: rgb(250, 157, 28); /* teks jadi oranye */
+  }
+
+  /* Ubah juga warna arrow (ikon bawaan accordion) */
+  .accordion-button:not(.collapsed)::after {
+    color: rgb(250, 157, 28);
+    filter: invert(47%) sepia(83%) saturate(532%) hue-rotate(360deg) brightness(100%) contrast(96%);
+  }
+
+  /* Saat accordion terbuka */
+  .accordion-button:not(.collapsed) {
+    color: rgb(250, 157, 28) !important; /* teks jadi oranye */
+    background-color: #fff; /* biar background tetap putih */
+    box-shadow: none; /* opsional, hilangin shadow */
+  }
+</style>
+
 <div class="accordion" id="accordionExample">
-  <!-- 1 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading1">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse1"
-        aria-expanded="false"
-        aria-controls="collapse1"
+    <!-- 1 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading1">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse1"
+          aria-expanded="false"
+          aria-controls="collapse1"
+        >
+          Mengenal Kartu Kredit Bank Mega
+        </button>
+      </h2>
+      <div
+        id="collapse1"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading1"
+        data-bs-parent="#accordionExample"
       >
-        Mengenal Kartu Kredit Bank Mega
-      </button>
-    </h2>
-    <div
-      id="collapse1"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading1"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body">
-        <!-- Konten isi di sini -->
+        <div class="accordion-body">
+          <!-- Konten isi di sini -->
+          <div class="faq-mobilemodal-pakk-card-text">
+              <p><img class="img-fluid" src="https://cdn.bankmega.com/prod.mega.cms.media/filer_public/ba/ed/baed91e6-7ae4-407a-96df-8121bfbd9ff8/perkenalan_kartu_kredit.jpeg"></p>
+              <ol type="A">
+                <li><strong>Chip</strong>
+
+                <p>Transaksi menggunakan teknologi chip memberikan perlindungan data nasabah lebih tinggi dari pada menggunakan pita magnetik. Setiap transaksi dengan menggunakan chip, data akan terkirim dalam bentuk pesan rahasia &nbsp;yang berubah setiap transaksi, sehingga data lebih aman dari pemalsuan atau pencurian.</p>
+                </li>
+                <li><strong>Nomor Kartu Kredit</strong>
+                <p>Nomor Kartu Kredit Pemegang Kartu Kredit terdiri dari 16 (enam belas) angka. Hindari memberikan nomor Kartu Kredit ini kepada siapapun untuk alasan apapun, agar terhindar dari penyalahgunaan Kartu Kredit. Saat melakukan pembayaran tagihan pastikan nomor Kartu Kredit tertulis dengan benar</p>
+                </li>
+                <li><strong>Nama Pemegang Kartu Kredit</strong>
+                <p>Nama Pemegang Kartu Kredit akan dicetak sesuai dengan identitas pribadi (KTP) yang terdaftar pada sistem Bank. Apabila nama Pemegang Kartu terlalu panjang, Bank akan melakukan penyesuaian nama untuk pencetakkan pada Kartu.</p>
+                </li>
+                <li><strong>Masa Berlaku Kartu Kredit</strong>
+                <p>Masa Berlaku Kartu Kredit terdiri dari bulan dan tahun dimana menunjukkan batas waktu penggunaan Kartu tersebut. Kartu berlaku hingga tanggal terakhir dibulan dan tahun yang dicetak tersebut.</p>
+                </li>
+                <li><strong>Logo Visa</strong>
+                <p>Merupakan logo yang memberikan jaminan bahwa Kartu Kredit Bank diterima di seluruh Merchant yang menampilkan logo VISA di seluruh dunia.</p>
+                </li>
+                <li><strong>Logo</strong><strong><em>Contactless</em></strong>
+                <p>Transaksi dapat dilakukan secara nirsentuh/<em>contactless</em>&nbsp;diseluruh outlet yang memiliki mesin EDC berlogo&nbsp;<em>contactless</em>&nbsp;di dalam dan luar negeri yang memberi manfaat lebih cepat, praktis, dan mudah bagi Pemegang Kartu</p>
+                </li>
+                <li><strong>CVV</strong>
+                <p>Kode 3 (tiga) angka verifikasi yang dapat digunakan sebagai pengaman saat bertransaksi melalui media internet. Kode ini merupakan identitas pribadi dan wajib dirahasiakan dari pihak manapun termasuk pihak Bank.</p>
+
+                <ol type="i">
+                  <li><strong>Definisi</strong>
+
+                  <ol type="a">
+                    <li><strong>Bank&nbsp;</strong>merupakan badan usaha yang menghimpun dana dari masyarakat dalam bentuk simpanan dan menyalurkannya kepada masyarakat dalam bentuk kredit dan atau bentuk-bentuk lainnya dalam rangka meningkatkan taraf hidup masyarakat.</li>
+                    <li><strong>Hari Kalender&nbsp;</strong>merupakan Seluruh hari dalam satu bulan, termasuk di dalamnya hari libur.</li>
+                    <li><strong>Hari Kerja&nbsp;</strong>merupakan<strong>h</strong>ari yang berlaku pada saat jam operasional kantor yaitu hari Senin hingga Jumat diluar hari libur nasional dan/atau hari besar keagamaan</li>
+                    <li><strong>Kartu Kredit&nbsp;</strong>(selanjutnya disebut “Kartu”) adalah kartu yang diterbitkan oleh Bank yang digunakanuntuk melakukan pembayaran atas kewajiban yang timbul dari suatu kegiatan ekonomi, termasuk transaksi pembayaran dan/atau untuk melakukan Penarikan Tunai, dan pengguna alat pembayaran menggunakan Kartu&nbsp;berkewajiban untuk melakukan pembayaran pada waktu yang disepakati baik dengan pelunasan secara sekaligus ataupun dengan pembayaran secara angsuran.</li>
+                    <li><strong>Kartu Utama</strong>adalah Kartu&nbsp;yang diberikan kepada Pemegang Kartu</li>
+                    <li><strong>Kartu Tambahan</strong>adalah Kartu&nbsp;yang diberikan kepada Pemegang Kartu&nbsp;Tambahan&nbsp;yang penggunaannya merupakan tanggung jawab dari Pemegang Kartu utama.</li>
+                    <li><strong>Merchant</strong>adalah perusahaan atau pedagang yang bergerak di bidang jasa dan atau di bidang perdagangan yang mempunyai perjanjian dengan Bank untuk menerima pembayaran dengan Kartu.</li>
+                    <li><strong>Minimum Pembayaran</strong>adalah jumlah pembayaran terendah yang harus dilunasi paling lambat pada saat Tanggal Jatuh Tempo Pembayaran.</li>
+                    <li><strong>MPC&nbsp;</strong><strong><em>(Membership, Points, Coupons</em></strong><strong>)</strong><strong>&nbsp;Points&nbsp;</strong>adalah program&nbsp;<em>loyalty</em>&nbsp;untuk setiap transaksi yang&nbsp;dilakukan oleh Pemegang Kartu dengan mengikuti ketentuan di point 13.4</li>
+                    <li><strong>Pagu Kredit</strong>adalah batas maksimum Fasilitas Kredit yang diberikan oleh Bank kepada Pemegang Kartu&nbsp;Utama dan Kartu Tambahan&nbsp;untuk penggunaan Kartu.</li>
+                    <li><strong>Pagu&nbsp;</strong><strong>K</strong><strong>redit&nbsp;</strong><strong>G</strong><strong>abungan</strong>adalah jumlah maksimal fasilitas kredit yang disetujui oleh Bank Mega&nbsp;untuk semua rekening Kartu yang dimiliki nasabah di dalam Bank.</li>
+                    <li><strong>Pemakaian diluar Pagu Kredit&nbsp;</strong><strong>(O</strong><strong>verlimit</strong><strong>)</strong>adalah penggunaan Kartu Bank Mega&nbsp;yang melampaui pagu&nbsp;Kredit dan/atau pagu&nbsp;Kredit Gabungan termasuk di dalamnya&nbsp;limit&nbsp;Pembelanjaan, Pengambilan Tunai, semua transaksi termasuk&nbsp;bunga dan biaya-biaya&nbsp;</li>
+                    <li><strong>Pemberitahuan Tagihan</strong>adalah lembar pemberitahuan tagihan atas transaksi-transaksi yang dilakukan dengan Kartu, yang dikirim oleh Bank setiap bulan kepada Pemegang Kartu.</li>
+                    <li><strong>Pemegang Kartu</strong><strong><em>(Cardholder</em></strong><strong>)</strong>&nbsp;adalah seseorang yang namanya tercantum pada Kartu&nbsp;yang disetujui dan diberi hak oleh Bank untuk menggunakan Kartu Definisi ini juga berlaku untuk Pemegang Kartu&nbsp;Tambahan (Supplementary card).</li>
+                    <li><strong>Pemegang Kartu Tambahan&nbsp;</strong><strong><em>(Supplementary card)</em></strong>merupakan&nbsp;orang yang telah disetujui dan diberikan hak oleh Bank untuk menerima Kartu&nbsp;Tambahan dan yang telah memperoleh&nbsp;ijin dari&nbsp;Pemegang Kartu</li>
+                    <li><strong>Pemegang Kartu Utama</strong>adalah orang yang disetujui dan diberikan hak oleh Bank untuk menerima Kartu&nbsp;Utama dan bertanggung jawab untuk seluruh pembayaran atas transaksi-transaksi yang dilakukan oleh&nbsp;Pemegang Kartu&nbsp;Utama maupun Pemegang Kartu</li>
+                    <li><strong>Penarikan Tunai</strong><strong><em>(Cash Advance)</em></strong>&nbsp;adalah transaksi pengambilan uang tunai dengan menggunakan Kartu&nbsp;yang akan ditagihkan ke rekening Pemegang Kartu.</li>
+                    <li><strong>Penjamin</strong>adalah seseorang atau institusi yang bertindak sebagai penanggung jawab untuk semua hal yang berhubungan dengan penggunaan Kartu&nbsp;oleh Pemegang Kartu&nbsp;yang menjadi tanggung jawabnya.</li>
+                    <li><strong>PIN&nbsp;</strong><strong><em>(Personal Identification Number)</em></strong>adalah nomor sandi Pribadi berupa rangkaian angka yang dapat ditentukan oleh Pemegang Kartu atas Kartu yang dimilikinya, yang dapat digunakan untuk semua transaksi Pembelanjaan, Penarikan Tunai&nbsp;atau transaksi lainnya</li>
+                    <li><strong>Tanggal Jatuh Tempo Pembayaran</strong>adalah tanggal batas akhir pembayaran tagihan yang tertera dalam Pemberitahuan Tagihan.</li>
+                    <li><strong>Tanggal Tagihan</strong>adalah tanggal terakhir penutupan pembukuan rekening tagihan atas transaksi-transaksi yang dilakukan dengan Kartu.</li>
+                    <li><strong>Total Tagihan</strong>adalah jumlah yang menjadi kewajiban Pemegang Kartu&nbsp;sampai dengan Tanggal Tagihan atas transaksi-transaksi yang dilakukan dengan Kartu.</li>
+                  </ol>
+                  </li>
+                </ol>
+                </li>
+              </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading2">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse2"
+          aria-expanded="false"
+          aria-controls="collapse2"
+        >
+          Aktivasi dan PIN Kartu
+        </button>
+      </h2>
+      <div
+        id="collapse2"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading2"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <!-- Konten isi di sini -->
+          <div class="faq-mobilemodal-pakk-card-text">
+            <ul>
+              <li>Kartu diterbitkan atas nama Pemegang Kartu dan hanya dapat digunakan oleh Pemegang Kartu. Kartu yang digunakan oleh pihak / orang lain dengan alasan dan keadaan apapun sepenuhnya merupakan tanggung jawab dan risiko dari Pemegang Kartu.</li>
+              <li>Pemegang Kartu Utama dan Pemegang Kartu Tambahan dapat melakukan aktivasi dan mendapatkan PIN secara mandiri dengan mengirimkan sms dari nomor handphone yang terdaftar di Bank. Notifikasi akan dikirimkan kepada nomor handphone yang digunakan untuk melakukan proses permohonan aktivasi dan PIN.</li>
+              <li>Berikut cara Aktivasi dan Pengajuan PIN Kartu:</li>
+            </ul>
+
+            <ol>
+              <li>Kirim SMS ke 3377 dengan format:</li>
+              <li>PIN4 digit akhir nomor Kartu Kredittanggal lahir (DDMMYYYY)6 digit PIN yang diinginkan</li>
+              <li>Perubahan PIN dapat dilakukan melalui:</li>
+            </ol>
+
+            <p>a. SMS: KirimSMS ke 3377 dengan format: PIN4 digit akhir nomor Kartu Kredittanggal lahir (DDMMYYYY)6 digit PIN yang baru</p>
+
+            <p>b. M-Smile: Menu Layanan &gt; Kartu Kredit: Ubah PIN &gt; Masukkan Tanggal lahir, PIN Baru, dan Konfirmasi Pin Baru &gt; Ubah</p>
+
+            <p>c. ATM: Registrasi PIN &gt; Masukkan PIN Baru &gt; lanjut</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading3">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse3"
+          aria-expanded="false"
+          aria-controls="collapse3"
+        >
+          Penggunaan Kartu
+        </button>
+      </h2>
+      <div
+        id="collapse3"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading3"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <!-- Konten isi di sini -->
+          <div class="faq-mobilemodal-pakk-card-text">
+            <ol>
+              <li><strong>Masa Berlaku Kartu</strong><br>
+              a.&nbsp;Masa berlaku akan berakhir pada hari terakhir pada bulan dan tahun yang tercantum pada Kartu, kecuali terjadi pembatalan oleh Bank atau atas permintaan Pemegang Kartu.<br>
+              b. Bank berwenang untuk tidak memperpanjang Kartu yang belum maupun yang telah habis masa berlakunya sesuai dengan pertimbangan dan kebijaksanaan Bank dengan memperhatikan ketentuan dan peraturan perundang-undangan yang berlaku. Kartu yang dapat diperpanjang adalah Kartu dalam kondisi tidak terblokir, antara lain seperti tidak ada pemakaian yang melebihi Pagu Kredit, tidak ada keterlambatan pembayaran, dan nasabah sudah melakukan aktivasi Kartu.&nbsp;<br>
+              &nbsp;</li>
+              <li><strong>Pagu Kredit</strong><br>
+              a. Pemegang Kartu akan diberikan pagu kredit sesuai dengan hasil Analisa bank.<br>
+              b. Pemegang Kartu dapat mengajukan tambahan pagu kredit Kartu &nbsp; dengan menghubungi Layanan MegaCall 08041500010. Bank berwenang untuk mengabulkan atau menolak permohonan tersebut..<br>
+              c. Pemegang Kartu berkewajiban menjaga risiko kreditnya dengan menjaga pola transaksi berikut dengan pembayaran secara tepat waktu.<br>
+              d. Pemegang Kartu harus memastikan penggunaan Kartu sesuai pagu Kredit beserta kelonggaran yang digunakan.<br>
+              e. Jika transaksi dengan menggunakan Kartumelebihi pagu kredit yang ditetapkan Bank, maka Pemegang Kartu harus segera melunasi kelebihan tersebut dan akan dikenakan biaya yang besarnya ditetapkan oleh Bank dimana dapat dilihat pada point 4 Syarat dan Ketentuan ini<br>
+              f. Biaya atas penggunaan Kartu melebihi Batas Kredit akan dikenakan pada saat terjadinya kelebihan jumlah pemakaian tersebut.<br>
+              g. Bank berdasarkan kebijakannya dapatmenentukan tipe Kartu beserta pagu kredit atas Kartu yang besarnya akan diberitahukan kepada Pemegang Kartu. Pagu kredit yang dimaksud dapat dikurangi atau dibatalkan sewaktu-waktu tanpa syarat (unconditionally cancelled at anytime) oleh Bank. Pagu Kredit juga dapat dibatalkan secara otomatis apabila kondisi Pemegang Kartu menurun menjadi kurang lancar, diragukan, atau macet dengan pemberitahuan dari Bank 30 Hari Kerja sebelumnya.<br>
+              h. Bank berhak mengubah besarnya pagu Kredit beserta biaya yang ditetapkan, perubahan akan diberitahukan kepada Pemegang Kartu.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading4">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse4"
+          aria-expanded="false"
+          aria-controls="collapse4"
+        >
+          Penagihan dan Pembayaran Tagihan
+        </button>
+      </h2>
+      <div
+        id="collapse4"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading4"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-mobilemodal-pakk-card-text">
+            <ol>
+              <li>
+              <h4><strong>Penagihan</strong></h4>
+
+              <ol type="a">
+                <li>Pemberitahuan Tagihan akan dikirim oleh Bank setiap bulan sekali kepada Pemegang Kartumelalui tagihan fisik ataupun tagihan elektronik ke alamat atau email Pemegang Kartu&nbsp;yang tercatat dalam sistem administrasi Bank, sesuai dengan pilihan Pemegang Kartu.</li>
+                <li>Tagihan Rekening KartuPemegang Kartu&nbsp;akan dikirimkan kepada Pemegang Kartu&nbsp;sebelum Tanggal Jatuh Tempo Pembayaran, dengan mencantumkan:
+                <ol>
+                  <li>Rincian transaksi dan seluruh jumlah yang harus dibayar yang dituangkan dalam mata uang Rupiah;</li>
+                  <li>Pembayaran minimum yang dapat dilakukan;</li>
+                  <li>Tanggal Jatuh Tempo Pembayaran;</li>
+                  <li>Informasi lainnya yang relevan;</li>
+                  <li>Dengan ketentuan bahwa jumlah minimum yang jatuh tempo juga meliputi setiap jumlah minimum yang jatuh tempo yang belum dibayarkan dari jangka waktu penagihan sebelumnya dan pemakaian melebihi Pagu Kredit yang ditetapkan.</li>
+                </ol>
+                </li>
+                <li>Bunga akan dikenakan apabila
+                <ol>
+                  <li>Tidak melakukan pembayaran atas jumlah tagihan Kartu</li>
+                  <li>Melakukan pembayaran kurang dari Total Tagihan Kartu (tidak penuh)</li>
+                  <li>Melakukan pembayaran minimum atau penuh setelah tanggal jatuh tempo</li>
+                  <li>Melakukan transaksi Tarik Tunai&nbsp;<em>(cash advance)</em></li>
+                </ol>
+                </li>
+              </ol>
+
+              <p>&nbsp;</p>
+              </li>
+              <li>
+              <h4><strong>Pembayaran</strong></h4>
+
+              <ol type="a">
+                <li>Pemegang Kartu dapat melakukan pembayaran tagihan melalui berbagai fasilitas pembayaran, yaitu::
+                <ol type="i">
+                  <li>M-Smile, melalui menu: Akun Saya &gt; Pilih Kartu Kredit &gt; Bayar Tagihan &gt; Lanjut &gt; Masukkan Nominal Bayar dan M-Pin &gt; Lanjut</li>
+                  <li>ATM Bank Mega, melalui menu: Pembayaran &gt; Kartu Kredit &gt; Pilih nama Bank &gt; masukkan nomor Kartu &gt; Lanjut</li>
+                  <li>Kantor Cabang Bank Mega: Pembayaran tagihan Kartu Kredit melalui teller kantor cabang Bank Mega dengan biaya Rp25.000</li>
+                  <li>ATM Bersama dengan biaya Rp15.000</li>
+                  <li>Mobile Banking/Internet Banking Bank Lain dengan biaya yang berlaku.</li>
+                </ol>
+                </li>
+                <li>Keberatan perincian transaksi :
+                <ol type="i">
+                  <li>Keberatan atas perincian transaksi (dispute) harus disampaikan oleh Pemegang Kartukepada Bank dalam jangka waktu 30 (tiga&nbsp;puluh) Hari Kalender sejak Tanggal Penagihan&nbsp;melalui MegaCall 08041500010</li>
+                  <li>Keberatan yang disampaikankepada Bank setelah&nbsp;melebihi&nbsp;jangka waktu &nbsp;sebagaimana disebutkan dalam&nbsp;poin 5.2.2.1&nbsp;akan&nbsp;menjadi tanggung jawab Pemegang Kartu</li>
+                </ol>
+                </li>
+                <li>Jika Pemegang Kartu tidak memiliki tabungan/giro di Bank, pembayaran tagihan dapat dilakukan dengan cara:
+                <ol type="i">
+                  <li>Pembayaran Tunai melalui kantor cabang Bank Mega terdekat dengan biaya sesuai dengan ketentuan yang berlaku.</li>
+                  <li>Pembayaran dari Bank lain (tunai/cek/giro/non tunai) dengan mencantumkan:</li>
+                </ol>
+                </li>
+                <li>Nama yang tercantum pada Kartu Kredit</li>
+                <li>16 digit nomor Kartu Kredit, dan</li>
+                <li>Nominal pembayaran
+                <ol type="i">
+                  <li>Pembayaran akan dibukukan setelah dana efektif terkredit ke Bank, pastikan pembayaran dilakukan minimal 3 hari sebelum tanggal jatuh tempo.</li>
+                  <li>Dalam hal Pemegang Kartu tidak melakukan pembayaran tagihan sebagaimana diatur dalam ketentuan umum ini, maka Bank dapat menggunakan jasa pihak ketiga untuk melakukan penagihan sampai dengan tagihan dan denda dibayar lunas.</li>
+                </ol>
+                </li>
+              </ol>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading5">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse5"
+          aria-expanded="false"
+          aria-controls="collapse5"
+        >
+          Kualitas Kredit
+        </button>
+      </h2>
+      <div
+        id="collapse5"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading5"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-mobilemodal-pakk-card-text">
+            <ol>
+              <li>Status Kolektibilitas Pembayaran Pemegang Kartu:
+              <ol type="a">
+                <li>Kolektibilitas “Lancar”, yaitu kondisi tagihan Kartuyang dibayar sebesar Total Tagihan/Minimum Pembayaran dan/atau lebih dari Minimum Pembayaran secara tepat waktu tidak melewati Tanggal Jatuh Tempo Pembayaran.</li>
+                <li>Kolektibilitas “Dalam Perhatian Khusus”, yaitu kondisi tagihan Kartuyang belum dibayar antara 1-90 Hari Kalender setelah lewat Tanggal Jatuh Tempo Pembayaran.</li>
+                <li>Kolektibilitas “Kurang Lancar”, yaitu kondisi tagihan Kartuyang belum dibayar antara 91-120 Hari Kalender setelah lewat Tanggal Jatuh Tempo Pembayaran.</li>
+                <li>Kolektibilitas “Diragukan”, yaitu kondisi tagihan Kartuyang belum dibayar antara 121-180 Hari Kalender setelah lewat Tanggal Jatuh Tempo Pembayaran.</li>
+                <li>Kolektibilitas “Macet”, yaitu kondisi tagihan Kartuyang belum dibayar lebih dari 180 Hari Kalender setelah lewat Tanggal Jatuh Tempo Pembayaran.</li>
+              </ol>
+              </li>
+              <li>Dalam hal Pemegang Kartu tetap tidak membayar tagihan sampai dengan Tanggal Jatuh Tempo Pembayaran atau membayar kurang dari Minimum Pembayaran, maka Bank akan memberikan peringatan melalui&nbsp;<em>SMS/WhatsApp/Email</em>serta informasi kepada Pemegang Kartu yang dinyatakan dalam Pemberitahuan Tagihan berikutnya.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading6">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse6"
+          aria-expanded="false"
+          aria-controls="collapse6"
+        >
+          Hak dan Kewajiban Pemegang Kartu
+        </button>
+      </h2>
+      <div
+        id="collapse6"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading6"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-mobilemodal-pakk-card-text">
+            <ol>
+              <li>
+              <h4><strong>Hak Pemegang Kartu:</strong></h4>
+
+              <ol type="a">
+                <li>Menikmati seluruh fitur dan manfaat dalam Kartu Kredit Bank Mega sesuai dengan ketentuan masing-masing produk/program/layanan dengan tujuan baik dan tidak melanggar undang-undang atau peraturan yang berlaku di Indonesia.</li>
+                <li>Mendapatkan kemudahan akses informasi tagihan/promosi/fitur/benefit/informasi lainnya melalui media yang ditentukan oleh Bank, antara lain:&nbsp;website&nbsp;www.bankmega.com, lembar tagihan melalui surat/email, MegaCall 08041500010 (24 jam), M-Smile, atau media lainnya.</li>
+                <li>Apabila timbul kerugian yang dialami oleh Pemegang Kartu yang disebabkan seperti antara lain kesalahan pencatatan transaksi, transaksi tak dikenal, perhitungan Bunga atau Biaya Administrasi di dalam Lembar Tagihan Kartu Kredit, maka Pemegang Kartu dapat menghubungi MegaCall 08041500010 untuk mengajukan sanggahan dan/atau permohonan koreksi transaksi, penghapusan Bunga atau Biaya Administrasi selambatnya 30 (tiga puluh )Hari Kalender setelah tanggal cetak tagihan. Sebelum adanya keputusan mengenai keberatan atau penghapusan tersebut, Pemegang Kartu dapat untuk melakukan setidaknya Pembayaran Minimum sebelum tanggal Jatuh Tempo. Bank dapat untuk menyetujui ataupun menolak permohonan/pengajuan keberatan Pemegang Kartu dalam waktu selambatnya 20 (dua puluh) Hari Kerja, dan dapat memperpanjang jangka waktu paling lama 20 (dua puluh) Hhari Kerja&nbsp;apabila penyelesaiannya memerlukan pihak ke 3 (tiga)&nbsp;sejak diajukannya permohonan/keberatan tersebut, sesuai dengan ketentuan yang berlaku.</li>
+                <li>Pemegang Kartuberhak meminta salinan atau fotokopi dari sales draft atas penggunaan Kartu &nbsp;untuk setiap transaksi pembelanjaan atau setiap transaksi pengambilan tunai yang dilakukan melalui&nbsp;<em>teller</em>, dalam waktu 45 (empat puluh lima) Hari Kalender sejak tanggal Lembar Penagihan yang mencatat transaksi tersebut dan dengan pengenaan Biaya Administrasi</li>
+                <li>Pemegang Kartu berhak meminta ringkasan transaksi untuk 1(satu) tahun terakhir dengan pengenaan biaya administrasi.</li>
+                <li>Untuk setiap transaksi yang dilakukan, Pemegang Kartu akan mendapatkan informasi bila transaksi berhasil atau gagal dilakukan.</li>
+              </ol>
+
+              <p><strong>&nbsp;</strong></p>
+              </li>
+              <li>
+              <h4><strong>Kewajiban Pemegang Kartu</strong></h4>
+
+              <ol type="a">
+                <li>Menjaga Kartu &nbsp;sebaik-baiknya dan secara aman, serta akan segera melaporkan secara lisan atau tertulis kepada Bank apabila Kartu &nbsp;Pemegang Kartu hilang atau dicuri dan lakukan pemblokiran Kartu di M-Smile.</li>
+                <li>Menjaga kerahasiaan data pribadi, PIN, CVV dan OTP untuk menghindari penyalahgunaan Kartu &nbsp;oleh pihak lain sehingga akibat yang timbul dari kelalaian Pemegang Kartu akan menjadi tanggung jawab Pemegang Kartu, &nbsp;terkecuali dalam hal terjadi tindak pidana pemalsuan Kartu atau dalam kasus kehilangan/kecurian Kartu &nbsp;yang telah dilaporkan ke Bank sesuai prosedur yang telah ditetapkan dalam Buku Petunjuk Layanan ini.</li>
+                <li>Membayar tagihan atas seluruh transaksi yang dilakukan dengan menggunakan Kartu &nbsp;miliknya beserta Kartu tambahan (jika ada), dengan pembayaran penuh atau pembayaran minimum paling lambat pada tanggal jatuh tempo. Informasi biaya mengacu pada point 4.1.</li>
+                <li>Apabila Pemegang Kartu tidak melakukan pembayaran atas seluruh Total Tagihan dan/atau melakukan pembayaran melewati Tanggal Jatuh Tempo Pembayaran, maka Bank akan mengenakan bunga yang besarnya ditetapkan oleh Bank dari setiap transaksi yang dilakukan, dengan mengacu pada point 4.1, yang akan diperhitungkan dalam Pemberitahuan Tagihan bulan berikutnya.</li>
+                <li>Apabila Pemegang Kartu adalah Warga Negara Asing dan akan kembali ke negaranya karena sudah habis masa kerjanya di Indonesia atau karena alasan apa pun juga, maka &nbsp;Pemegang Kartu berjanji untuk melunasi semua tagihan Kartu &nbsp;yang tersisa dan mengembalikan Kartu &nbsp;dalam jangka waktu paling lambat 1 (satu) minggu sebelum tanggal keberangkatan.</li>
+                <li>Bila terdapat perubahan data, Pemegang Kartu wajib melakukan pengkinian data serta memberikan akses informasi untuk kebutuhan surat menyurat, penagihan, dan korespondensi dengan Bank, yang dilakukan melalui sarana yang telah ditentukan oleh Bank. Prosedur pengkinian data mengacu pada point 9.</li>
+              </ol>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading7">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse7"
+          aria-expanded="false"
+          aria-controls="collapse7"
+        >
+          Pengkinian Data
+        </button>
+      </h2>
+      <div
+        id="collapse7"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading7"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <ol>
+              <li>Pemegang Kartu wajib memberitahu secara tertulis/lisan kepada Bank bila ada perubahan alamat penagihan dan/atau perusahaan dimana Pemegang Kartu bekerja dan/atau nomor handphone dan/atau nomor telepon.</li>
+              <li>Keterlambatan atau tidak diterimanya penyampaian Pemberitahuan Tagihan beserta seluruh denda, bunga dan akibat lain dari keterlambatan pembayaran yang diakibatkan oleh terlambatnya/tidak diterimanya pemberitahuan perubahan alamat dari Pemegang Kartu kepada Bank, sepenuhnya menjadi tanggung jawab Pemegang Kartu.</li>
+              <li>Apabila terjadi perubahan data, segera perbaharui melalui MegaCall 08041500010.</li>
+              <li>Perubahan data alamat, &nbsp;nomor telepon dan email dapat melalui aplikasi M-Smile.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 8 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading8">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse8"
+          aria-expanded="false"
+          aria-controls="collapse8"
+        >
+          Pengakhiran Perjanjian
+        </button>
+      </h2>
+      <div
+        id="collapse8"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading8"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <ol>
+              <li>Dalam hal terjadi salah satu kejadian dibawah ini:
+              <ol type="a">
+                <li>Pemegang Kartu dan/atau Penjamin terlibat perkara pidana maupun perdata</li>
+                <li>Harta kekayaan Pemegang Kartudan/atau Penjamin disita.</li>
+                <li>Perusahaan Pemegang Kartudan/atau Penjamin dibubarkan/dilikuidasi atau ijin usahanya dicabut oleh pihak berwajib.</li>
+                <li>Pemegang Kartu melakukan penutupan atas jaminan&nbsp;<em>(back to back)</em></li>
+                <li>Pemegang Kartudan/atau Penjamin tidak memenuhi ketentuan/kewajiban yang dimaksud dalam persyaratan dan ketentuan ini berikut setiap perpanjangan/ perubahan/pembaharuannya serta ketentuan lainnya yang ditetapkan oleh Bank.</li>
+                <li>Pernyataan/ keterangan yang diberikan Pemegang Kartudan/ atau Penjamin kepada Bank menurut pertimbangan Bank ternyata tidak benar.</li>
+                <li>Pemegang Kartumelakukan penutupan fasilitas Kartu.</li>
+                <li>Pemegang Kartutelah bermukim di luar Indonesia.</li>
+                <li>Pemegang Kartumeninggal dunia maka kewajibannya diselesaikan oleh ahli warisnya.</li>
+              </ol>
+              </li>
+              <li>Untuk proses pengakhiran perjanjian ini, maka Bank akanmemblokir dan/ atau membatalkan dan/atau membekukan Kartu&nbsp;Utama beserta Kartu Tambahan (bila ada)&nbsp;dan seluruh hutang Pemegang Kartu&nbsp;menjadi jatuh tempo. Tagihan harus dibayar seketika dan sekaligus lunas.</li>
+              <li>Bank dan Pemegang Kartuberkewajiban untuk memenuhi setiap kewajibannya yang belum diselesaikan pada saat terjadinya pengakhiran perjanjian ini.</li>
+              <li>Permohonan penutupan fasilitas Kartu atas inisiatif Pemegang Kartudapat disampaikan melalui MegaCall 08041500010 pada hari dan jam kerja atau seluruh kantor cabang Bank terdekat.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading9">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse9"
+          aria-expanded="false"
+          aria-controls="collapse9"
+        >
+          Penanganan Keluhan
+        </button>
+      </h2>
+      <div
+        id="collapse9"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading9"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <ol>
+              <li>Dalam hal terdapat pertanyaan dan/atau keluhan/pengaduan terkait dengan transaksi yang dilakukan, maka Pemegang Kartudapat mengajukan keluhan baik secara tertulis ke seluruh kantor cabang dan/ atau secara lisan melalui Megacall 08041500010 dan/atau melalui Web Bank Mega (hubungi kami) dan/atau melalui M-Smile.</li>
+              <li>Dalam hal pengajuan keluhan dilakukan secara tertulis, Pemegang Kartuwajib melampirkan copy bukti- bukti transaksi dan bukti pendukung lainnya.</li>
+              <li>Bank akan melakukan pemeriksaan/investigasi atas pengaduan Pemegang Kartusesuai dengan kebijakan dan prosedur yang berlaku di Bank.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading10">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse10"
+          aria-expanded="false"
+          aria-controls="collapse10"
+        >
+          Penyelesaian Sengketa
+        </button>
+      </h2>
+      <div
+        id="collapse10"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading10"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <ol>
+              <li>Apabila terjadi sengketa di kemudian hari antara Pemegang Kartudan Bank, maka akan diselesaikan terlebih dahulu dengan pihak Bank.</li>
+              <li>Dalam hal tidak tercapai kesepakatan penyelesaian sengketa sebagaimana dimaksud pada point 1 diatas, maka Pemegang Kartudan Bank dapat melakukan penyelesaian sengketa di luar Pengadilan melalui Lembaga Alternatif Penyelesaian Sengketa yang ditetapkan oleh Otoritas Jasa Keuangan (OJK), yaitu Lembaga Alternatif Penyelesaian Sengketa Sektor Jasa Keuagan (LAPSSJK).</li>
+              <li>Untuk hal-hal yang mungkin timbul dan segala akibat dari permohonan dan keanggotaan ini, Bank dan Pemegang Kartu setuju memilih tempat kediaman hukum yang sah dan tetap di Kantor Panitera Pengadilan Negeri Jakarta Selatan, demikian dengan tidak mengurangi hak Bank untuk mengajukan gugatan/tuntutan melalui Pengadilan Negeri lainnya dalam wilayah Republik Indonesia.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading11">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse11"
+          aria-expanded="false"
+          aria-controls="collapse11"
+        >
+          Lain–lain
+        </button>
+      </h2>
+      <div
+        id="collapse11"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading11"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <ol>
+              <li>Persyaratan dan ketentuan ini merupakan satu kesatuan dan bagian yang tidak terpisahkan dari aplikasi permohonan Kartut,sehingga mengikat seketika sejak Pemegang Kartu menerima dan menggunakan Kartu.</li>
+              <li>Setiap perubahan, penambahan maupun Kuasa yang merupakan bagian dari perjanjian ini adalah merupakan satu kesatuan yang satu dengan yang lain dan harus dipergunakan secara bersama-sama serta tidak dapat dipisah-pisahkan.</li>
+              <li>Bank secara bijaksana akan menjaga dan menjalankan prinsip keamanan serta kerahasiaan data Pemegang Kartusesuai ketentuan perundangan yang berlaku.</li>
+              <li>Setiap transaksi menggunakan Kartu yang memiliki fitur points, maka akan mendapatkan MPC Points. Segala ketentuan mengenai MPC Points mengacu pada website&nbsp;<a href="https://bankmega.com/id/personal/mpc-points/">https://bankmega.com/id/personal/mpc-points/</a></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading12">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse12"
+          aria-expanded="false"
+          aria-controls="collapse12"
+        >
+          Persetujuan Syarat & Ketentuan
+        </button>
+      </h2>
+      <div
+        id="collapse12"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading12"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <p>Dengan membaca penjelasan yang cukup mengenai produk Kartu Kredit yang terdapat dalam Petunjuk Layanan ini, maka diharapkan Pemegang Kartu telah mengerti dan memahami dengan baik serta menyetujui syarat dan ketentuan yang ditetapkan oleh Bank. Apabila Pemegang Kartu tidak setuju dengan ketentuan dan syarat tersebut di atas dapat segera menghubungi MegaCall 08041500010 (24 jam) untuk penjelasan lebih lanjut maupun pembatalan Kartu.</p>
+            <p>&nbsp;</p>
+            <p>PERJANJIAN INI TELAH DISESUAIKAN DENGAN KETENTUAN PERUNDANG-UNDANGAN TERMASUK KETENTUAN PERATURAN OTORITAS JASA KEUANGAN</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 13 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading13">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse13"
+          aria-expanded="false"
+          aria-controls="collapse13"
+        >
+          Ringkasan Informasi Produk dan Layanan (RIPLAY)
+        </button>
+      </h2>
+      <div
+        id="collapse13"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading13"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body">
+          <div class="faq-webmodal-pakk-card-text">
+            <p>Ringkasan Informasi Produk dan Layanan (RIPLAY) klik : <a data-link="https://bankmega.com/prod.mega.cms.media/filer_public/b5/d0/b5d0b962-93c1-4aba-a06d-8c7005e928bb/ringkasan_informasi_produk_dan_layanan_kartu_kredit.pdf" href="#openPdf">di sini</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 14 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading14">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse14"
+          aria-expanded="false"
+          aria-controls="collapse14"
+        >
+          Aktivasi Kartu Kredit di M–Smile Informasi Transaksi 3DS
+        </button>
+      </h2>
+      <div
+        id="collapse14"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading14"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body"></div>
+      </div>
+    </div>
+
+    <!-- 15 -->
+    <div class="accordion-item border-0 border-bottom">
+      <h2 class="accordion-header" id="heading15">
+        <button
+          class="accordion-button collapsed text-dark bg-white shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#collapse15"
+          aria-expanded="false"
+          aria-controls="collapse15"
+        >
+          Informasi Transaksi 3DS
+        </button>
+      </h2>
+      <div
+        id="collapse15"
+        class="accordion-collapse collapse fade"
+        aria-labelledby="heading15"
+        data-bs-parent="#accordionExample"
+      >
+        <div class="accordion-body"></div>
       </div>
     </div>
   </div>
-
-  <!-- 2 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading2">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse2"
-        aria-expanded="false"
-        aria-controls="collapse2"
-      >
-        Penggunaan Kartu
-      </button>
-    </h2>
-    <div
-      id="collapse2"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading2"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body">
-        <!-- Konten isi di sini -->
-      </div>
-    </div>
-  </div>
-
-  <!-- 3 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading3">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse3"
-        aria-expanded="false"
-        aria-controls="collapse3"
-      >
-        Penagihan dan Pembayaran Tagihan
-      </button>
-    </h2>
-    <div
-      id="collapse3"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading3"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body">
-        <!-- Konten isi di sini -->
-      </div>
-    </div>
-  </div>
-
-  <!-- 4 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading4">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse4"
-        aria-expanded="false"
-        aria-controls="collapse4"
-      >
-        Kualitas Kredit
-      </button>
-    </h2>
-    <div
-      id="collapse4"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading4"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 5 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading5">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse5"
-        aria-expanded="false"
-        aria-controls="collapse5"
-      >
-        Hak dan Kewajiban Pemegang Kartu
-      </button>
-    </h2>
-    <div
-      id="collapse5"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading5"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 6 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading6">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse6"
-        aria-expanded="false"
-        aria-controls="collapse6"
-      >
-        Pengkinian Data
-      </button>
-    </h2>
-    <div
-      id="collapse6"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading6"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 7 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading7">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse7"
-        aria-expanded="false"
-        aria-controls="collapse7"
-      >
-        Pengakhiran Perjanjian
-      </button>
-    </h2>
-    <div
-      id="collapse7"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading7"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 8 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading8">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse8"
-        aria-expanded="false"
-        aria-controls="collapse8"
-      >
-        Penanganan Keluhan
-      </button>
-    </h2>
-    <div
-      id="collapse8"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading8"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 9 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading9">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse9"
-        aria-expanded="false"
-        aria-controls="collapse9"
-      >
-        Penyelesaian Sengketa
-      </button>
-    </h2>
-    <div
-      id="collapse9"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading9"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 10 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading10">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse10"
-        aria-expanded="false"
-        aria-controls="collapse10"
-      >
-        Lain–lain
-      </button>
-    </h2>
-    <div
-      id="collapse10"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading10"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 11 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading11">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse11"
-        aria-expanded="false"
-        aria-controls="collapse11"
-      >
-        Persetujuan Syarat & Ketentuan
-      </button>
-    </h2>
-    <div
-      id="collapse11"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading11"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 12 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading12">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse12"
-        aria-expanded="false"
-        aria-controls="collapse12"
-      >
-        Ringkasan Informasi Produk dan Layanan (RIPLAY)
-      </button>
-    </h2>
-    <div
-      id="collapse12"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading12"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 13 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading13">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse13"
-        aria-expanded="false"
-        aria-controls="collapse13"
-      >
-        Aktivasi Kartu Kredit di M–Smile
-      </button>
-    </h2>
-    <div
-      id="collapse13"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading13"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-
-  <!-- 14 -->
-  <div class="accordion-item border-0 border-bottom">
-    <h2 class="accordion-header" id="heading14">
-      <button
-        class="accordion-button collapsed fw-semibold text-dark bg-white shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#collapse14"
-        aria-expanded="false"
-        aria-controls="collapse14"
-      >
-        Informasi Transaksi 3DS
-      </button>
-    </h2>
-    <div
-      id="collapse14"
-      class="accordion-collapse collapse fade"
-      aria-labelledby="heading14"
-      data-bs-parent="#accordionExample"
-    >
-      <div class="accordion-body"></div>
-    </div>
-  </div>
-</div>
